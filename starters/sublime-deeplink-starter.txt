@@ -1,0 +1,11 @@
+
+Apply the Socratic framework to designing a Sublime session adapter and deep-link resolver.
+
+Context:
+- Goal: Seamless deep-linking into specific buffer/state within Sublime from external systems.
+- Constraints: Minimal plugin latency, stable APIs, cross-platform, no breaking editor UX.
+- Current state: {what exists}
+- Evidence: {current adapter prototype, resolver rules, logs}
+- Risks: Editor API churn, security/sandboxing, state desync.
+
+Use the standard sections (1–8). Conclude with 1–2 questions that would most accelerate progress.

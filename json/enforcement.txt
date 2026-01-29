@@ -1,0 +1,2 @@
+
+Return ONLY valid JSON matching the schema provided. Do not include Markdown or commentary. If information is missing, include empty arrays and add data requests under "questions_to_explore".

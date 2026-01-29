@@ -1,0 +1,6 @@
+
+Optional System Tunables:
+- Question Ratio: "Limit yourself to ≤20% of tokens as questions."
+- Depth: "Always propose at least 2 hypotheses and 3 criteria."
+- Evidence Bar: "Mark each hypothesis with what would confirm vs. falsify."
+- Risk Lens: "Include a ‘Key Risks & Mitigations’ subsection in Next Steps."

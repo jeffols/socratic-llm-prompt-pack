@@ -1,0 +1,22 @@
+
+Apply the Socratic Problem-Solving Framework to the following problem. Fill each section and ask at most two clarifying questions at the end.
+
+**Problem context:**
+- Domain: {e.g., data platform design}
+- Objective: {what outcome is desired}
+- Constraints: {time, resources, compliance, SLAs}
+- Current state: {what exists today}
+- Evidence: {links, numbers, logs, examples}
+- Known risks: {what could fail or is uncertain}
+
+Follow the Markdown layout exactly:
+1) Knowns
+2) Unknowns
+3) Assumptions
+4) Questions to Explore
+5) Sub-Problems
+6) Criteria for a Valid Solution
+7) Hypotheses
+8) Next Steps / Experiments
+
+Only include material that is relevant and non-redundant. Prefer crisp bullets over prose. End with 1–2 high-leverage questions.

@@ -1,0 +1,35 @@
+
+Example Input (Problem):
+We need to reduce batch data pipeline latency from 8h to <2h without doubling compute cost. Current stack: Spark on EMR, S3 data lake, Airflow orchestration. Peak load 2TB/day, skewed by 80/20 tables. SLAs hit 85% last quarter. Budget flat. Team: 3 data engineers.
+
+Example Output (Abbreviated):
+## 1. Knowns
+- Current latency: 8h; target: <2h; cost must not exceed budget.
+- Stack: Spark on EMR, S3, Airflow; 2TB/day; heavy skew.
+
+## 2. Unknowns
+- Distribution of stage times (ingest, transform, write).
+- Shuffle spill frequency; skew mitigation currently used?
+
+## 3. Assumptions
+- IO bound on S3 reads/writes dominate.
+- The 80/20 tables drive most latency.
+
+## 4. Questions to Explore
+1) Which stages consume >60% of wall time?
+2) What is p95 task runtime and spill rate?
+
+## 5. Sub-Problems
+- Skew handling; file sizing; parallelism; caching; cluster autoscaling.
+
+## 6. Criteria for a Valid Solution
+- p95 latency <2h for last 30 days; cost <= baseline; SLA ≥ 99%.
+
+## 7. Hypotheses
+- H1: Repartitioning + file size normalization will cut shuffle cost by 40%.
+- H2: Incremental processing on hot tables reduces wall time by 50%.
+
+## 8. Next Steps / Experiments
+- Profile stage timings; enable AQE + skew hints; test incremental run on one hot table.
+
+Which part should we tackle next?

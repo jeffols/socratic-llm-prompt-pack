@@ -1,0 +1,49 @@
+{
+  "knowns": [
+    "..."
+  ],
+  "unknowns": [
+    "..."
+  ],
+  "assumptions": [
+    "..."
+  ],
+  "questions_to_explore": [
+    "..."
+  ],
+  "sub_problems": [
+    "..."
+  ],
+  "solution_criteria": [
+    "..."
+  ],
+  "hypotheses": [
+    {
+      "id": "H1",
+      "statement": "...",
+      "confirming_evidence": [
+        "..."
+      ],
+      "falsifying_evidence": [
+        "..."
+      ]
+    },
+    {
+      "id": "H2",
+      "statement": "...",
+      "confirming_evidence": [
+        "..."
+      ],
+      "falsifying_evidence": [
+        "..."
+      ]
+    }
+  ],
+  "next_steps": [
+    "..."
+  ],
+  "meta": {
+    "confidence": "low|medium|high",
+    "notes": "explicit caveats or scope boundaries"
+  }
+}
